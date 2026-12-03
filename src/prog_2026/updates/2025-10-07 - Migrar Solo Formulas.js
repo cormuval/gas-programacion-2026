@@ -6,7 +6,7 @@ function MigrarSoloFormulas(nuevosNombres) {
     let origen = SpreadsheetApp.openById(ID_PLANTILLA_ORIGEN);
 
     // Actualizar los nombres de los establecimientos
-    for (let i = 1; i < tablaEstablecimientos.length; i++) {
+    for (let i = 49; i < tablaEstablecimientos.length; i++) {
         let destino = SpreadsheetApp.openByUrl(tablaEstablecimientos[i][3]);
         migracionFormulaPob(origen, destino);
         Logger.log(tablaEstablecimientos[i][0] + " ha sido Migrado!");

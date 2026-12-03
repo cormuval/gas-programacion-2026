@@ -4,7 +4,7 @@
  */
 function eliminarFilasVaciasEstablecimiento() {
   // 1. Identificadores de tu hoja de cálculo
-  var spreadsheetId = "1Yc4t7SmTrXuffMsnr5le1a_V7uoBKmVMnw4WWgzv3Cs";
+  var spreadsheetId = "1RfzDcTQfVeKwhA0qRv7W2yyot0ySABjb5uaRM5EZSdQ";
   var nombreHoja = "BD_HNC";
   
   // 2. Abrir el archivo y obtener la hoja
